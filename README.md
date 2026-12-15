@@ -30,4 +30,6 @@ tests/            pytest tests
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
+pip install -e .
 ```
+Download `lichess_db_standard_rated_2013-01.pgn.zst` from [database.lichess.org](https://database.lichess.org) into `data/raw/`.
