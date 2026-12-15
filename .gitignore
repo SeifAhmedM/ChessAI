@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+.venv/
+
+# Data (too big for GitHub) - keep the folders, ignore the files
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Trained models
+models/
+*.pt
+
+# Editor / OS
+.vscode/
+Thumbs.db
