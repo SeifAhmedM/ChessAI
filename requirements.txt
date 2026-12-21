@@ -5,3 +5,4 @@ zstandard==0.23.0
 pytest==8.3.4
 jupyter==1.1.1
 matplotlib==3.11.2
+pyarrow==27.0.0
